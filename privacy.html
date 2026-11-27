@@ -12,7 +12,7 @@
 
 <article id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 25 September 2026</p>
+<p class="meta">Effective date: 28 November 2026</p>
 
 <p>Loadwell ("the app") is developed by Özgür Deniz Kaçar, Türkiye ("we", "us"). This policy explains what data the app processes, why, and your choices. Contact: <a href="mailto:odkacar@gmail.com">odkacar@gmail.com</a>.</p>
 
@@ -21,7 +21,7 @@
 <li><strong>Account.</strong> A user ID from Firebase Authentication. If you sign in with Apple or Google, we receive the name and email address that provider shares. Guest mode creates an anonymous account with no personal details.</li>
 <li><strong>Profile and preferences.</strong> Display name, units, theme, language.</li>
 <li><strong>Training data.</strong> Workouts you log (exercises, sets, repetitions, weights, duration, dates), body weight entries, custom workouts, and your weekly plan.</li>
-<li><strong>Onboarding quiz.</strong> Your answers (goals, experience, schedule, equipment, lifestyle such as sleep habits) and an optional free-text note.</li>
+<li><strong>Onboarding quiz.</strong> Your answers: sex (optional, "prefer not to say" is available), birth year, height, weight and target weight, goal and pace, training history, daily activity, training days and session length, where you train and your home equipment, focus areas, self-reported pain or injury areas, cardio preferences, usual sleep hours, what stopped you before, and an optional free-text note. Pain areas are only used to leave risky exercises out of your program; they are not a diagnosis.</li>
 <li><strong>Health data (Apple Health, optional, read-only).</strong> With your permission the app reads sleep, heart-rate variability (HRV) and resting heart rate. The app never writes to Apple Health.</li>
 <li><strong>Purchases.</strong> Subscription status and transaction identifiers from Apple, processed through RevenueCat. We never receive your payment card details.</li>
 <li><strong>Shared workouts.</strong> When you share a custom workout, a copy of that workout (name and exercise list) is stored under a 6-character code so that anyone with the code can view it.</li>
@@ -32,18 +32,19 @@
 <ul>
 <li>To provide the app: store your training history, compute statistics, streaks, badges and your body map.</li>
 <li><strong>Readiness score:</strong> computed on your device from your Apple Health data.</li>
-<li><strong>AI features (premium and plan summary):</strong> to generate your plan summary, personal programs and weekly report, the relevant inputs — quiz answers and note, training statistics and, for the weekly report, your readiness score and average sleep duration — are sent from our server to Google's Gemini API. The generated text is stored in your account. This is done only to provide these features to you.</li>
+<li><strong>AI features (premium and plan summary):</strong> to generate your plan summary, personal programs, daily coach note, weekly/monthly program adjustments and weekly report, the relevant inputs are sent from our server to an AI provider. For the plan summary, personal programs, daily coach note and weekly/monthly program adjustments, your quiz answers and note, your workout logs (exercise, sets, weight, reps), your "how was it?" answers, your weekly/monthly check-in answers and, for the daily note only, your readiness summary (sleep, HRV, resting heart rate) are sent to Anthropic's Claude API. For the weekly report, your training statistics, readiness score, average sleep duration and the change in your sleep, HRV and resting heart rate compared to your own average are sent to Google's Gemini API. The generated text is stored in your account. This is done only to provide these features to you.</li>
 <li>To manage your subscription and restore purchases.</li>
 <li>To send notifications you enable (scheduled on your device).</li>
 </ul>
 
 <h2>3. Health data</h2>
-<p>Data from Apple Health is used only to provide health and training management to you. It is never used for advertising or data mining, never sold, and never shared with third parties except the AI processing described above, which happens only when you use the weekly report. Derived values (readiness score, average sleep) may be stored with your weekly report.</p>
+<p>Data from Apple Health is used only to provide health and training management to you. It is never used for advertising or data mining, never sold, and never shared with third parties except the AI processing described above, which happens only when you use the weekly report (Gemini) or the daily coach note (Claude). Derived values (readiness score, average sleep) may be stored with your weekly report.</p>
 
 <h2>4. Service providers</h2>
 <ul>
 <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions) — hosting and storage; servers may be located in the United States.</li>
-<li><strong>Google Gemini API</strong> — AI text generation as described above.</li>
+<li><strong>Anthropic Claude API</strong> — plan summary, personal program, daily coach note and weekly/monthly program adjustment generation as described above; servers in the United States.</li>
+<li><strong>Google Gemini API</strong> — weekly report generation as described above, and the daily note in older app versions (same readiness inputs).</li>
 <li><strong>RevenueCat</strong> — subscription management.</li>
 <li><strong>Apple</strong> — sign in, payments, Apple Health.</li>
 </ul>
@@ -69,7 +70,7 @@
 
 <article id="tr" lang="tr">
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 25 Eylül 2026</p>
+<p class="meta">Yürürlük tarihi: 28 Kasım 2026</p>
 
 <p>Loadwell ("uygulama"), Özgür Deniz Kaçar (Türkiye) tarafından geliştirilmektedir ("biz"). Bu politika, uygulamanın hangi verileri neden işlediğini ve seçeneklerinizi açıklar. İletişim: <a href="mailto:odkacar@gmail.com">odkacar@gmail.com</a>.</p>
 
@@ -78,7 +79,7 @@
 <li><strong>Hesap.</strong> Firebase Authentication'dan bir kullanıcı kimliği. Apple ya da Google ile giriş yaparsanız bu sağlayıcının paylaştığı ad ve e-posta adresi. Misafir modu, kişisel bilgi içermeyen anonim bir hesap oluşturur.</li>
 <li><strong>Profil ve tercihler.</strong> Görünen ad, birim, tema, dil.</li>
 <li><strong>Antrenman verileri.</strong> Kaydettiğiniz antrenmanlar (hareketler, setler, tekrarlar, ağırlıklar, süre, tarih), vücut ağırlığı kayıtları, kendi antrenmanlarınız ve haftalık planınız.</li>
-<li><strong>Başlangıç anketi.</strong> Cevaplarınız (hedef, deneyim, program, ekipman, uyku gibi yaşam alışkanlıkları) ve isteğe bağlı serbest metin notunuz.</li>
+<li><strong>Başlangıç anketi.</strong> Cevaplarınız: cinsiyet (isteğe bağlı, "belirtmek istemiyorum" seçeneği var), doğum yılı, boy, kilo ve hedef kilo, hedef ve hız, antrenman geçmişi, gün içi hareket, antrenman günleri ve süresi, nerede antrenman yaptığınız ve evdeki ekipmanınız, öncelikli bölgeler, kendi bildirdiğiniz ağrı ya da sakatlık bölgeleri, kardiyo tercihleri, ortalama uyku süreniz, daha önce bırakma sebepleriniz ve isteğe bağlı serbest metin notunuz. Ağrı bölgeleri yalnızca riskli hareketleri programınızdan çıkarmak için kullanılır; bir teşhis değildir.</li>
 <li><strong>Sağlık verileri (Apple Sağlık, isteğe bağlı, yalnızca okuma).</strong> İzin verirseniz uygulama uyku, kalp atış hızı değişkenliği (HRV) ve dinlenme nabzını okur. Uygulama Apple Sağlık'a hiçbir şey yazmaz.</li>
 <li><strong>Satın almalar.</strong> Apple'dan gelen abonelik durumu ve işlem kimlikleri, RevenueCat üzerinden işlenir. Kart bilgilerinizi hiçbir zaman almayız.</li>
 <li><strong>Paylaşılan antrenmanlar.</strong> Kendi antrenmanınızı paylaştığınızda, antrenmanın bir kopyası (adı ve hareket listesi) 6 karakterlik bir kodla saklanır; kodu bilen herkes görüntüleyebilir.</li>
@@ -89,18 +90,19 @@
 <ul>
 <li>Uygulamayı sunmak için: antrenman geçmişinizi saklamak; istatistik, seri, rozet ve kas haritanızı hesaplamak.</li>
 <li><strong>Hazırlık skoru:</strong> Apple Sağlık verilerinizden cihazınızda hesaplanır.</li>
-<li><strong>AI özellikleri (premium ve plan özeti):</strong> plan özetiniz, kişisel programlarınız ve haftalık raporunuz üretilirken ilgili girdiler — anket cevapları ve notunuz, antrenman istatistikleriniz ve haftalık rapor için hazırlık skorunuz ile ortalama uyku süreniz — sunucumuzdan Google'ın Gemini API'sine gönderilir. Üretilen metin hesabınızda saklanır. Bu yalnızca size bu özellikleri sunmak için yapılır.</li>
+<li><strong>AI özellikleri (premium ve plan özeti):</strong> plan özetiniz, kişisel programlarınız, günlük koç notunuz, haftalık/aylık program ayarlarınız ve haftalık raporunuz üretilirken ilgili girdiler sunucumuzdan bir AI sağlayıcısına gönderilir. Plan özeti, kişisel program, günlük koç notu ve haftalık/aylık program ayarı için anket cevaplarınız ve notunuz, antrenman kayıtlarınız (hareket, set, ağırlık, tekrar), "nasıldı?" cevaplarınız, haftalık/aylık anket cevaplarınız ve yalnızca günlük notta hazırlık özetiniz (uyku, HRV, dinlenme nabzı) Anthropic'in Claude API'sine gönderilir. Haftalık rapor için antrenman istatistikleriniz, hazırlık skorunuz, ortalama uyku süreniz ve uyku, HRV ile dinlenme nabzınızın kendi ortalamanıza göre değişimi Google'ın Gemini API'sine gönderilir. Üretilen metin hesabınızda saklanır. Bu yalnızca size bu özellikleri sunmak için yapılır.</li>
 <li>Aboneliğinizi yönetmek ve satın almaları geri yüklemek için.</li>
 <li>Açtığınız bildirimleri göndermek için (cihazınızda zamanlanır).</li>
 </ul>
 
 <h2>3. Sağlık verileri</h2>
-<p>Apple Sağlık verileri yalnızca size sağlık ve antrenman yönetimi sunmak için kullanılır. Reklam ya da veri madenciliği için kullanılmaz, satılmaz ve yukarıda anlatılan, yalnızca haftalık raporu kullandığınızda gerçekleşen AI işleme dışında üçüncü taraflarla paylaşılmaz. Türetilmiş değerler (hazırlık skoru, ortalama uyku) haftalık raporunuzla birlikte saklanabilir.</p>
+<p>Apple Sağlık verileri yalnızca size sağlık ve antrenman yönetimi sunmak için kullanılır. Reklam ya da veri madenciliği için kullanılmaz, satılmaz ve yukarıda anlatılan, yalnızca haftalık raporu (Gemini) ya da günlük koç notunu (Claude) kullandığınızda gerçekleşen AI işleme dışında üçüncü taraflarla paylaşılmaz. Türetilmiş değerler (hazırlık skoru, ortalama uyku) haftalık raporunuzla birlikte saklanabilir.</p>
 
 <h2>4. Hizmet sağlayıcılar</h2>
 <ul>
 <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions) — barındırma ve depolama; sunucular Amerika Birleşik Devletleri'nde olabilir.</li>
-<li><strong>Google Gemini API</strong> — yukarıda anlatılan AI metin üretimi.</li>
+<li><strong>Anthropic Claude API</strong> — yukarıda anlatılan plan özeti, kişisel program, günlük koç notu ve haftalık/aylık program ayarı üretimi; sunucular Amerika Birleşik Devletleri'nde.</li>
+<li><strong>Google Gemini API</strong> — yukarıda anlatılan haftalık rapor üretimi ve uygulamanın eski sürümlerinde günlük not (aynı hazırlık girdileriyle).</li>
 <li><strong>RevenueCat</strong> — abonelik yönetimi.</li>
 <li><strong>Apple</strong> — giriş, ödeme, Apple Sağlık.</li>
 </ul>
